@@ -1,0 +1,1 @@
+/home/alex/Repos/advent_of_code_2026/alex/target/debug/advent_of_code_2026: /home/alex/Repos/advent_of_code_2026/alex/src/day_01.rs /home/alex/Repos/advent_of_code_2026/alex/src/day_02.rs /home/alex/Repos/advent_of_code_2026/alex/src/main.rs

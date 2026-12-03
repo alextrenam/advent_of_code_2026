@@ -1,0 +1,3 @@
+# Advent of Code 2026 solutions
+
+Alex is using this as an excuse to learn and practice using Rust. Ellis is seemingly using a variety of languages to experiment...
